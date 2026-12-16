@@ -1,5 +1,5 @@
 // TROQUE pelo WhatsApp do laboratório (somente números, com DDI e DDD)
-export const LAB_WHATSAPP = '5562900000000'
+export const LAB_WHATSAPP = '5562998528211'
 
 export const STATUSES = [
   { key: 'novo', label: 'Pedido recebido' },
@@ -22,5 +22,4 @@ export function waLink(phone: string | null | undefined, text: string) {
   if (!digits) return ''
   const full = digits.startsWith('55') ? digits : '55' + digits
   return `https://wa.me/${full}?text=${encodeURIComponent(text)}`
-export const LAB_WHATSAPP = '5562998528211'
 }
